@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Google Map Implementation</string>
+    <string name="maps_intents_demo">Google Maps Intents Demo</string>
+    <string name="maps_intents_subtitle">Launch Google Maps actions without an API key or billing setup.</string>
+    <string name="show_taj_mahal">Show Taj Mahal on Map</string>
+    <string name="start_navigation">Start Navigation to Taj Mahal</string>
+    <string name="search_nearby">Search Restaurants Nearby</string>
+</resources>

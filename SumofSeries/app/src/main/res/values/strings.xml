@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Sum of Series</string>
+    <string name="label_n">Value of n = %1$d</string>
+</resources>

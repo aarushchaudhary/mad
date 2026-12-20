@@ -1,0 +1,56 @@
+# ==========================================
+# Android & Gradle
+# ==========================================
+.gradle/
+**/.gradle/
+build/
+**/build/
+local.properties
+**/local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# ==========================================
+# IDEs (Android Studio / IntelliJ / VS Code)
+# ==========================================
+.idea/
+**/.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# ==========================================
+# Flutter & Dart
+# ==========================================
+.dart_tool/
+**/.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+.widget_preview/
+**/.widget_preview/
+**/doc/api/
+**/ios/Flutter/.last_build_id
+coverage/
+app.*.symbols
+app.*.map.json
+**/android/app/debug/
+**/android/app/profile/
+**/android/app/release/
+
+# ==========================================
+# OS & Misc
+# ==========================================
+.DS_Store
+Thumbs.db
+*.log
+*.swp
+*.pyc
